@@ -2,28 +2,28 @@
 
 Total Scrapers
 
-192
+193
 
 Expand
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCIgc3R5bGU9ImhlaWdodDoxZW07d2lkdGg6MWVtOyIgYXJpYS1oaWRkZW49InRydWUiIHJvbGU9ImltZyI+PHBhdGggZD0iTTIwIDVDMjAgNC40IDE5LjYgNCAxOSA0SDEzQzEyLjQgNCAxMiAzLjYgMTIgM0MxMiAyLjQgMTIuNCAyIDEzIDJIMjFDMjEuNiAyIDIyIDIuNCAyMiAzVjExQzIyIDExLjYgMjEuNiAxMiAyMSAxMkMyMC40IDEyIDIwIDExLjYgMjAgMTFWNVpNNCAxOUM0IDE5LjYgNC40IDIwIDUgMjBIMTFDMTEuNiAyMCAxMiAyMC40IDEyIDIxQzEyIDIxLjYgMTEuNiAyMiAxMSAyMkgzQzIuNCAyMiAyIDIxLjYgMiAyMVYxM0MyIDEyLjQgMi40IDEyIDMgMTJDMy42IDEyIDQgMTIuNCA0IDEzVjE5WiIgLz48L3N2Zz4=)
 
 OK
 
-104
+108
 
 Expand
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCIgc3R5bGU9ImhlaWdodDoxZW07d2lkdGg6MWVtOyIgYXJpYS1oaWRkZW49InRydWUiIHJvbGU9ImltZyI+PHBhdGggZD0iTTIwIDVDMjAgNC40IDE5LjYgNCAxOSA0SDEzQzEyLjQgNCAxMiAzLjYgMTIgM0MxMiAyLjQgMTIuNCAyIDEzIDJIMjFDMjEuNiAyIDIyIDIuNCAyMiAzVjExQzIyIDExLjYgMjEuNiAxMiAyMSAxMkMyMC40IDEyIDIwIDExLjYgMjAgMTFWNVpNNCAxOUM0IDE5LjYgNC40IDIwIDUgMjBIMTFDMTEuNiAyMCAxMiAyMC40IDEyIDIxQzEyIDIxLjYgMTEuNiAyMiAxMSAyMkgzQzIuNCAyMiAyIDIxLjYgMiAyMVYxM0MyIDEyLjQgMi40IDEyIDMgMTJDMy42IDEyIDQgMTIuNCA0IDEzVjE5WiIgLz48L3N2Zz4=)
 
 Degraded
 
-10
+11
 
 Expand
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCIgc3R5bGU9ImhlaWdodDoxZW07d2lkdGg6MWVtOyIgYXJpYS1oaWRkZW49InRydWUiIHJvbGU9ImltZyI+PHBhdGggZD0iTTIwIDVDMjAgNC40IDE5LjYgNCAxOSA0SDEzQzEyLjQgNCAxMiAzLjYgMTIgM0MxMiAyLjQgMTIuNCAyIDEzIDJIMjFDMjEuNiAyIDIyIDIuNCAyMiAzVjExQzIyIDExLjYgMjEuNiAxMiAyMSAxMkMyMC40IDEyIDIwIDExLjYgMjAgMTFWNVpNNCAxOUM0IDE5LjYgNC40IDIwIDUgMjBIMTFDMTEuNiAyMCAxMiAyMC40IDEyIDIxQzEyIDIxLjYgMTEuNiAyMiAxMSAyMkgzQzIuNCAyMiAyIDIxLjYgMiAyMVYxM0MyIDEyLjQgMi40IDEyIDMgMTJDMy42IDEyIDQgMTIuNCA0IDEzVjE5WiIgLz48L3N2Zz4=)
 
 Broken
 
-42
+38
 
 Expand
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCIgc3R5bGU9ImhlaWdodDoxZW07d2lkdGg6MWVtOyIgYXJpYS1oaWRkZW49InRydWUiIHJvbGU9ImltZyI+PHBhdGggZD0iTTIwIDVDMjAgNC40IDE5LjYgNCAxOSA0SDEzQzEyLjQgNCAxMiAzLjYgMTIgM0MxMiAyLjQgMTIuNCAyIDEzIDJIMjFDMjEuNiAyIDIyIDIuNCAyMiAzVjExQzIyIDExLjYgMjEuNiAxMiAyMSAxMkMyMC40IDEyIDIwIDExLjYgMjAgMTFWNVpNNCAxOUM0IDE5LjYgNC40IDIwIDUgMjBIMTFDMTEuNiAyMCAxMiAyMC40IDEyIDIxQzEyIDIxLjYgMTEuNiAyMiAxMSAyMkgzQzIuNCAyMiAyIDIxLjYgMiAyMVYxM0MyIDEyLjQgMi40IDEyIDMgMTJDMy42IDEyIDQgMTIuNCA0IDEzVjE5WiIgLz48L3N2Zz4=)
@@ -45,7 +45,7 @@ Expand
 Expand
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCIgc3R5bGU9ImhlaWdodDoxZW07d2lkdGg6MWVtOyIgYXJpYS1oaWRkZW49InRydWUiIHJvbGU9ImltZyI+PHBhdGggZD0iTTIwIDVDMjAgNC40IDE5LjYgNCAxOSA0SDEzQzEyLjQgNCAxMiAzLjYgMTIgM0MxMiAyLjQgMTIuNCAyIDEzIDJIMjFDMjEuNiAyIDIyIDIuNCAyMiAzVjExQzIyIDExLjYgMjEuNiAxMiAyMSAxMkMyMC40IDEyIDIwIDExLjYgMjAgMTFWNVpNNCAxOUM0IDE5LjYgNC40IDIwIDUgMjBIMTFDMTEuNiAyMCAxMiAyMC40IDEyIDIxQzEyIDIxLjYgMTEuNiAyMiAxMSAyMkgzQzIuNCAyMiAyIDIxLjYgMiAyMVYxM0MyIDEyLjQgMi40IDEyIDMgMTJDMy42IDEyIDQgMTIuNCA0IDEzVjE5WiIgLz48L3N2Zz4=)
 
-Last run: 2026-11-29 17:09 UTC
+Last run: 2026-12-06 17:25 UTC
 
 Expand
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCIgc3R5bGU9ImhlaWdodDoxZW07d2lkdGg6MWVtOyIgYXJpYS1oaWRkZW49InRydWUiIHJvbGU9ImltZyI+PHBhdGggZD0iTTIwIDVDMjAgNC40IDE5LjYgNCAxOSA0SDEzQzEyLjQgNCAxMiAzLjYgMTIgM0MxMiAyLjQgMTIuNCAyIDEzIDJIMjFDMjEuNiAyIDIyIDIuNCAyMiAzVjExQzIyIDExLjYgMjEuNiAxMiAyMSAxMkMyMC40IDEyIDIwIDExLjYgMjAgMTFWNVpNNCAxOUM0IDE5LjYgNC40IDIwIDUgMjBIMTFDMTEuNiAyMCAxMiAyMC40IDEyIDIxQzEyIDIxLjYgMTEuNiAyMiAxMSAyMkgzQzIuNCAyMiAyIDIxLjYgMiAyMVYxM0MyIDEyLjQgMi40IDEyIDMgMTJDMy42IDEyIDQgMTIuNCA0IDEzVjE5WiIgLz48L3N2Zz4=)
@@ -68,9 +68,9 @@ hna.de huffingtonpost.co.uk huffpost.com idnes.cz independent.co.uk
 independent.ie infranken.de irishexaminer.com irishmirror.ie
 irishtimes.com irozhlas.cz joe.ie jungefreiheit.de kabeleins.de
 karlsruhe-insider.de kreiszeitung.de ksta.de kurier.at latimes.com
-lidovky.cz lvz.de malaymail.com malaysiakini.com manager-magazin.de
-marketwatch.com maz-online.de mdr.de mediacourant.nl merkur.de
-metronieuws.nl mopo.de morgenpost.de msnbc.com n-tv.de ndr.de
+lidovky.cz lvz.de mainpost.de malaymail.com malaysiakini.com
+manager-magazin.de marketwatch.com maz-online.de mdr.de mediacourant.nl
+merkur.de metronieuws.nl mopo.de morgenpost.de msnbc.com n-tv.de ndr.de
 news-und-nachrichten.de news.de newsflash24.de newstatesman.com
 newsweek.com nordkurier.de nos.nl novinky.cz noz.de nrc.nl nu.nl nw.de
 nypost.com nytimes.com nzz.ch op-online.de orf.at ostsee-zeitung.de
@@ -90,7 +90,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:17
 
 **RSS:**
 [https://www.3sat.de/rss/zdf/gesellschaft](https://www.3sat.de/rss/zdf/gesellschaft)
@@ -99,7 +99,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:17
 
 **RSS:** [https://www.abendblatt.de/rss](https://www.abendblatt.de/rss)
 
@@ -107,7 +107,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:17
 
 **RSS:**
 [https://www.abendzeitung-muenchen.de/storage/rss/rss/alle-artikel-abendzeitung.xml](https://www.abendzeitung-muenchen.de/storage/rss/rss/alle-artikel-abendzeitung.xml)
@@ -116,7 +116,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:17
 
 **RSS:** [https://www.abs-cbn.com/feed](https://www.abs-cbn.com/feed)
 
@@ -124,7 +124,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:17
 
 **RSS:** [https://www.ac24.cz/feed/](https://www.ac24.cz/feed/)
 
@@ -132,7 +132,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://www.ad.nl/home/rss.xml](https://www.ad.nl/home/rss.xml)
@@ -141,7 +141,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:** [https://aftenposten.no/rss](https://aftenposten.no/rss)
 
@@ -149,7 +149,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:** [https://www.aktualne.cz/rss](https://www.aktualne.cz/rss)
 
@@ -157,7 +157,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://anotherangryvoice.blogspot.com/feeds/posts/default?alt=rss](https://anotherangryvoice.blogspot.com/feeds/posts/default?alt=rss)
@@ -166,7 +166,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [http://www.augsburger-allgemeine.de/augsburg/rss](http://www.augsburger-allgemeine.de/augsburg/rss)
@@ -175,7 +175,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://www.badische-zeitung.de/topnews.rss](https://www.badische-zeitung.de/topnews.rss)
@@ -184,7 +184,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://feeds.bbci.co.uk/news/rss.xml](https://feeds.bbci.co.uk/news/rss.xml)
@@ -193,7 +193,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://www.berliner-kurier.de/feed.xml](https://www.berliner-kurier.de/feed.xml)
@@ -202,16 +202,16 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://www.berliner-zeitung.de/feed.xml](https://www.berliner-zeitung.de/feed.xml)
 
 ![](assets/plots/berliner-zeitung-de.png)
 
-**Status:** BROKEN
+**Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://bernama.com/en/rssfeed.php](https://bernama.com/en/rssfeed.php)
@@ -220,7 +220,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [http://www.bild.de/rssfeeds/rss3-20745882,feed=alles.bild.html](http://www.bild.de/rssfeeds/rss3-20745882,feed=alles.bild.html)
@@ -229,7 +229,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:18
 
 **RSS:** [https://www.blesk.cz/rss](https://www.blesk.cz/rss)
 
@@ -237,7 +237,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:18
 
 **RSS:** [https://bnn.de/feed](https://bnn.de/feed)
 
@@ -245,15 +245,15 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:18
 
 **RSS:** [https://www.boston.com/feed/](https://www.boston.com/feed/)
 
 ![](assets/plots/boston-com.png)
 
-**Status:** BROKEN
+**Status:** ERROR
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://www.bostonglobe.com/?outputType=rss](https://www.bostonglobe.com/?outputType=rss)
@@ -262,7 +262,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://nachrichtenfeeds.br.de/rss/nachrichten/seiten/QXAPwyN](https://nachrichtenfeeds.br.de/rss/nachrichten/seiten/QXAPwyN)
@@ -271,7 +271,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ERROR
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.breakingnews.ie/feed/all.rss](https://www.breakingnews.ie/feed/all.rss)
@@ -280,7 +280,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [http://feeds.feedburner.com/BreitbartFeed](http://feeds.feedburner.com/BreitbartFeed)
@@ -289,7 +289,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.brisbanetimes.com.au/rss/national/queensland.xml](https://www.brisbanetimes.com.au/rss/national/queensland.xml)
@@ -298,16 +298,16 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.businessinsider.de/feed/businessinsider-alle-artikel](https://www.businessinsider.de/feed/businessinsider-alle-artikel)
 
 ![](assets/plots/businessinsider-de.png)
 
-**Status:** OK
+**Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.buzzfeed.com/index.xml](https://www.buzzfeed.com/index.xml)
@@ -316,15 +316,15 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:** [https://capetownetc.com/feed](https://capetownetc.com/feed)
 
 ![](assets/plots/capetownetc-com.png)
 
-**Status:** BROKEN
+**Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.cbsnews.com/latest/rss/evening-news](https://www.cbsnews.com/latest/rss/evening-news)
@@ -333,7 +333,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://ct24.ceskatelevize.cz/rss](https://ct24.ceskatelevize.cz/rss)
@@ -342,7 +342,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.cnet.com/rss/news/](https://www.cnet.com/rss/news/)
@@ -351,16 +351,16 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ERROR
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [http://rss.cnn.com/rss/cnn_latest.rss](http://rss.cnn.com/rss/cnn_latest.rss)
 
 ![](assets/plots/cnn-com.png)
 
-**Status:** OK
+**Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:** [https://cnnbrasil.com.br/feed](https://cnnbrasil.com.br/feed)
 
@@ -376,7 +376,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.dailymail.co.uk/news/index.rss](https://www.dailymail.co.uk/news/index.rss)
@@ -385,7 +385,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:19
 
 **RSS:** [https://decider.com/?feed=rss](https://decider.com/?feed=rss)
 
@@ -401,7 +401,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:19
 
 **RSS:** [https://denikn.cz/rss](https://denikn.cz/rss)
 
@@ -409,7 +409,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.denverpost.com/rss](https://www.denverpost.com/rss)
@@ -418,7 +418,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.der-postillon.com/feeds/posts/default?alt=rss&redirect=false](https://www.der-postillon.com/feeds/posts/default?alt=rss&redirect=false)
@@ -427,7 +427,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.derstandard.at/rss](https://www.derstandard.at/rss)
@@ -436,7 +436,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:** [https://www.derwesten.de/feed](https://www.derwesten.de/feed)
 
@@ -444,7 +444,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.deutschlandfunk.de/nachrichten-100.rss](https://www.deutschlandfunk.de/nachrichten-100.rss)
@@ -453,7 +453,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.deutschlandfunkkultur.de/politik-114.rss](https://www.deutschlandfunkkultur.de/politik-114.rss)
@@ -462,7 +462,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.dnn.de/arc/outboundfeeds/rss/](https://www.dnn.de/arc/outboundfeeds/rss/)
@@ -471,7 +471,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://rss.dw.com/rdf/rss-en-all](https://rss.dw.com/rdf/rss-en-all)
@@ -480,7 +480,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.echo24.de/rssfeed.rdf](https://www.echo24.de/rssfeed.rdf)
@@ -489,7 +489,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:** [https://epochtimes.de/rss](https://epochtimes.de/rss)
 
@@ -505,7 +505,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://evolvepolitics.com/feed](https://evolvepolitics.com/feed)
@@ -514,7 +514,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://feed.express.de/feed/rss/index.rss](https://feed.express.de/feed/rss/index.rss)
@@ -523,7 +523,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.faz.net/rss/aktuell/](https://www.faz.net/rss/aktuell/)
@@ -532,7 +532,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.finanzen.net/rss/news](https://www.finanzen.net/rss/news)
@@ -541,7 +541,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.fnp.de/rssfeed.rdf](https://www.fnp.de/rssfeed.rdf)
@@ -550,7 +550,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:** [https://focus.de/rss](https://focus.de/rss)
 
@@ -558,7 +558,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.forbes.com/business/feed/](https://www.forbes.com/business/feed/)
@@ -567,7 +567,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:** [https://fortune.com/feed](https://fortune.com/feed)
 
@@ -575,7 +575,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://moxie.foxbusiness.com/google-publisher/latest.xml](https://moxie.foxbusiness.com/google-publisher/latest.xml)
@@ -584,7 +584,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:** [https://foxnews.com/rss](https://foxnews.com/rss)
 
@@ -592,7 +592,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:** [http://www.fr.de/rssfeed.rdf](http://www.fr.de/rssfeed.rdf)
 
@@ -600,7 +600,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.frankenpost.de/topmeldung.rss2.feed](https://www.frankenpost.de/topmeldung.rss2.feed)
@@ -609,7 +609,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.freiepresse.de/rss/rss_regional.php](https://www.freiepresse.de/rss/rss_regional.php)
@@ -626,7 +626,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.geenstijl.nl/feeds/recent.atom](https://www.geenstijl.nl/feeds/recent.atom)
@@ -635,7 +635,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.handelsblatt.com/contentexport/feed/schlagzeilen](https://www.handelsblatt.com/contentexport/feed/schlagzeilen)
@@ -644,7 +644,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.haz.de/arc/outboundfeeds/rss/](https://www.haz.de/arc/outboundfeeds/rss/)
@@ -653,7 +653,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.heidelberg24.de/rssfeed.rdf](https://www.heidelberg24.de/rssfeed.rdf)
@@ -662,7 +662,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.heise.de/rss/heise.rdf](https://www.heise.de/rss/heise.rdf)
@@ -671,7 +671,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:** [https://domaci.hn.cz/?m=rss](https://domaci.hn.cz/?m=rss)
 
@@ -679,7 +679,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [http://www.hna.de/politik/rssfeed.xml](http://www.hna.de/politik/rssfeed.xml)
@@ -688,7 +688,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.huffingtonpost.co.uk/feeds/index.xml](https://www.huffingtonpost.co.uk/feeds/index.xml)
@@ -697,7 +697,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://chaski.huffpost.com/us/auto/vertical/politics](https://chaski.huffpost.com/us/auto/vertical/politics)
@@ -706,7 +706,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://servis.idnes.cz/rss.aspx?c=zpravodaj](https://servis.idnes.cz/rss.aspx?c=zpravodaj)
@@ -715,7 +715,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.independent.co.uk/news/rss](https://www.independent.co.uk/news/rss)
@@ -724,7 +724,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:** [https://independent.ie/rss](https://independent.ie/rss)
 
@@ -732,7 +732,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.infranken.de/storage/rss/rss/2.0/startseite.xml](https://www.infranken.de/storage/rss/rss/2.0/startseite.xml)
@@ -741,7 +741,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://feeds.feedburner.com/ieireland](https://feeds.feedburner.com/ieireland)
@@ -750,7 +750,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.irishmirror.ie/?service=rss](https://www.irishmirror.ie/?service=rss)
@@ -759,7 +759,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.irishtimes.com/arc/outboundfeeds/feed-irish-news/](https://www.irishtimes.com/arc/outboundfeeds/feed-irish-news/)
@@ -768,7 +768,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.irozhlas.cz/rss/irozhlas](https://www.irozhlas.cz/rss/irozhlas)
@@ -777,7 +777,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:** [https://www.joe.ie/feed](https://www.joe.ie/feed)
 
@@ -785,7 +785,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://jungefreiheit.de/?feed=rss2](https://jungefreiheit.de/?feed=rss2)
@@ -802,7 +802,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://karlsruhe-insider.de/?feed=rss2](https://karlsruhe-insider.de/?feed=rss2)
@@ -811,7 +811,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.kreiszeitung.de/rssfeed.rdf](https://www.kreiszeitung.de/rssfeed.rdf)
@@ -820,7 +820,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://feed.ksta.de/feed/rss/politik/index.rss](https://feed.ksta.de/feed/rss/politik/index.rss)
@@ -829,7 +829,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:** [https://kurier.at/xml/rssd](https://kurier.at/xml/rssd)
 
@@ -837,7 +837,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.latimes.com/politics/rss2.0.xml](https://www.latimes.com/politics/rss2.0.xml)
@@ -846,7 +846,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://servis.lidovky.cz/rss.aspx](https://servis.lidovky.cz/rss.aspx)
@@ -855,7 +855,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.lvz.de/arc/outboundfeeds/rss/](https://www.lvz.de/arc/outboundfeeds/rss/)
@@ -864,7 +864,15 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
+
+**RSS:** [https://mainpost.de/rss](https://mainpost.de/rss)
+
+![](assets/plots/mainpost-de.png)
+
+**Status:** OK
+
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.malaymail.com/feed/rss](https://www.malaymail.com/feed/rss)
@@ -873,7 +881,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.malaysiakini.com/rss/en/news](https://www.malaysiakini.com/rss/en/news)
@@ -882,7 +890,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.manager-magazin.de/news/index.rss](https://www.manager-magazin.de/news/index.rss)
@@ -891,7 +899,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://feeds.content.dowjones.io/public/rss/mw_realtimeheadlines](https://feeds.content.dowjones.io/public/rss/mw_realtimeheadlines)
@@ -900,7 +908,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://www.maz-online.de/arc/outboundfeeds/rss/](https://www.maz-online.de/arc/outboundfeeds/rss/)
@@ -909,7 +917,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://www.mdr.de/nachrichten/index-rss.xml](https://www.mdr.de/nachrichten/index-rss.xml)
@@ -918,7 +926,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://www.mediacourant.nl/feed/](https://www.mediacourant.nl/feed/)
@@ -927,7 +935,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [http://www.merkur.de/rssfeed.rdf](http://www.merkur.de/rssfeed.rdf)
@@ -936,7 +944,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://www.metronieuws.nl/feed/](https://www.metronieuws.nl/feed/)
@@ -945,7 +953,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://www.mopo.de/feed/](https://www.mopo.de/feed/)
 
@@ -953,7 +961,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://morgenpost.de/rss](https://morgenpost.de/rss)
 
@@ -961,7 +969,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ERROR
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://msnbc.com/feed](https://msnbc.com/feed)
 
@@ -969,7 +977,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://www.n-tv.de/rss](https://www.n-tv.de/rss)
 
@@ -977,7 +985,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [http://www.ndr.de/home/index-rss.xml](http://www.ndr.de/home/index-rss.xml)
@@ -986,7 +994,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://news-und-nachrichten.de/?feed=rss2](https://news-und-nachrichten.de/?feed=rss2)
@@ -995,7 +1003,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://www.news.de/rss/364367598/politik/](https://www.news.de/rss/364367598/politik/)
@@ -1004,7 +1012,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://newsflash24.de/?feed=rss2](https://newsflash24.de/?feed=rss2)
@@ -1013,7 +1021,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://www.newstatesman.com/feed/](https://www.newstatesman.com/feed/)
@@ -1022,7 +1030,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://newsweek.com/rss](https://newsweek.com/rss)
 
@@ -1038,7 +1046,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://feeds.nos.nl/nosnieuwsalgemeen](https://feeds.nos.nl/nosnieuwsalgemeen)
@@ -1047,23 +1055,23 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://www.novinky.cz/rss](https://www.novinky.cz/rss)
 
 ![](assets/plots/novinky-cz.png)
 
-**Status:** BROKEN
+**Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://noz.de/rss](https://noz.de/rss)
 
 ![](assets/plots/noz-de.png)
 
-**Status:** DEGRADED
+**Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://nrc.nl/rss](https://nrc.nl/rss)
 
@@ -1071,7 +1079,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://www.nu.nl/rss](https://www.nu.nl/rss)
 
@@ -1079,7 +1087,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://www.nw.de/\_export/site_rss/nw/index.rss](https://www.nw.de/_export/site_rss/nw/index.rss)
@@ -1088,7 +1096,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:** [https://nypost.com/?feed=rss2](https://nypost.com/?feed=rss2)
 
@@ -1096,7 +1104,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml](https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml)
@@ -1105,7 +1113,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:** [https://www.nzz.ch/recent.rss](https://www.nzz.ch/recent.rss)
 
@@ -1113,7 +1121,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.op-online.de/rssfeed.rdf](https://www.op-online.de/rssfeed.rdf)
@@ -1122,7 +1130,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:** [https://rss.orf.at/news.xml](https://rss.orf.at/news.xml)
 
@@ -1130,7 +1138,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.ostsee-zeitung.de/arc/outboundfeeds/rss/](https://www.ostsee-zeitung.de/arc/outboundfeeds/rss/)
@@ -1139,7 +1147,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://pagesix.com/?feed=rss2](https://pagesix.com/?feed=rss2)
@@ -1148,7 +1156,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [http://www.parlamentnilisty.cz/export/rss.aspx](http://www.parlamentnilisty.cz/export/rss.aspx)
@@ -1157,7 +1165,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.presseportal.de/rss/presseportal.rss2](https://www.presseportal.de/rss/presseportal.rss2)
@@ -1174,7 +1182,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.rbb24.de/aktuell/index.xml/feed=rss.xml](https://www.rbb24.de/aktuell/index.xml/feed=rss.xml)
@@ -1183,7 +1191,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://relevanzreporter.de/feed](https://relevanzreporter.de/feed)
@@ -1192,7 +1200,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.rnd.de/arc/outboundfeeds/rss/](https://www.rnd.de/arc/outboundfeeds/rss/)
@@ -1201,7 +1209,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://rollingstone.de/?feed=rss2](https://rollingstone.de/?feed=rss2)
@@ -1210,7 +1218,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:** [https://rp-online.de/feed.rss](https://rp-online.de/feed.rss)
 
@@ -1218,7 +1226,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.rte.ie/feeds/rss/?index=/news/](https://www.rte.ie/feeds/rss/?index=/news/)
@@ -1227,7 +1235,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.rtl.de/rss/feed/news](https://www.rtl.de/rss/feed/news)
@@ -1236,7 +1244,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.rtlnieuws.nl/rss.xml](https://www.rtlnieuws.nl/rss.xml)
@@ -1245,7 +1253,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.rtlnieuws.nl/rss.xml](https://www.rtlnieuws.nl/rss.xml)
@@ -1254,7 +1262,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:** [https://ruhr24.de/feed](https://ruhr24.de/feed)
 
@@ -1262,7 +1270,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://ruhrnachrichten.de/?feed=rss2](https://ruhrnachrichten.de/?feed=rss2)
@@ -1271,7 +1279,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.saechsische.de/arc/outboundfeeds/rss/](https://www.saechsische.de/arc/outboundfeeds/rss/)
@@ -1288,7 +1296,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.seznamzpravy.cz/rss](https://www.seznamzpravy.cz/rss)
@@ -1297,16 +1305,16 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.sfgate.com/bayarea/feed/bay-area-news-429.php](https://www.sfgate.com/bayarea/feed/bay-area-news-429.php)
 
 ![](assets/plots/sfgate-com.png)
 
-**Status:** BROKEN
+**Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:24
 
 **RSS:** [https://shz.de/rss](https://shz.de/rss)
 
@@ -1314,7 +1322,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:24
 
 **RSS:** [https://skwawkbox.org/feed/](https://skwawkbox.org/feed/)
 
@@ -1322,7 +1330,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://feeds.skynews.com/feeds/rss/home.xml](https://feeds.skynews.com/feeds/rss/home.xml)
@@ -1331,7 +1339,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.spiegel.de/schlagzeilen/index.rss](https://www.spiegel.de/schlagzeilen/index.rss)
@@ -1340,7 +1348,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.srf.ch/news/bnf/rss/1922](https://www.srf.ch/news/bnf/rss/1922)
@@ -1349,7 +1357,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.stern.de/feed/standard/all/](https://www.stern.de/feed/standard/all/)
@@ -1358,7 +1366,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://stuttgarter-zeitung.de/index.rss](https://stuttgarter-zeitung.de/index.rss)
@@ -1367,7 +1375,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://rss.sueddeutsche.de/alles](https://rss.sueddeutsche.de/alles)
@@ -1376,7 +1384,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.suedkurier.de/storage/rss/rss/sbh.xml](https://www.suedkurier.de/storage/rss/rss/sbh.xml)
@@ -1393,7 +1401,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.swr.de/~rss/index.xml](https://www.swr.de/~rss/index.xml)
@@ -1402,7 +1410,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.swr3.de/~rss/index.xml](https://www.swr3.de/~rss/index.xml)
@@ -1411,7 +1419,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.swrfernsehen.de/~rss/index.xml](https://www.swrfernsehen.de/~rss/index.xml)
@@ -1420,7 +1428,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.t-online.de/nachrichten/feed.rss](https://www.t-online.de/nachrichten/feed.rss)
@@ -1429,7 +1437,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:** [https://t3n.de/rss.xml](https://t3n.de/rss.xml)
 
@@ -1445,7 +1453,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://partner-feeds.publishing.tamedia.ch/rss/tagesanzeiger](https://partner-feeds.publishing.tamedia.ch/rss/tagesanzeiger)
@@ -1454,7 +1462,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml](https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml)
@@ -1463,7 +1471,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [http://www.tagesspiegel.de/contentexport/feed/home](http://www.tagesspiegel.de/contentexport/feed/home)
@@ -1472,7 +1480,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:** [https://taz.de/rss.xml](https://taz.de/rss.xml)
 
@@ -1480,7 +1488,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://techrepublic.com/?feed=rss2](https://techrepublic.com/?feed=rss2)
@@ -1489,7 +1497,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.telegraaf.nl/rss.xml](https://www.telegraaf.nl/rss.xml)
@@ -1498,7 +1506,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.telegraph.co.uk/rss.xml](https://www.telegraph.co.uk/rss.xml)
@@ -1515,16 +1523,16 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://thecanary.co/?feed=rss](https://thecanary.co/?feed=rss)
 
 ![](assets/plots/thecanary-co.png)
 
-**Status:** DEGRADED
+**Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://theguardian.com/data/rss](https://theguardian.com/data/rss)
@@ -1533,7 +1541,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.thejournal.ie/feed/](https://www.thejournal.ie/feed/)
@@ -1550,7 +1558,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:** [https://www.thesun.ie/feed/](https://www.thesun.ie/feed/)
 
@@ -1558,7 +1566,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.thueringer-allgemeine.de/rss](https://www.thueringer-allgemeine.de/rss)
@@ -1567,7 +1575,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:25
 
 **RSS:** [https://time.com/feed](https://time.com/feed)
 
@@ -1575,7 +1583,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:25
 
 **RSS:** [https://tribpub.com/rss](https://tribpub.com/rss)
 
@@ -1583,7 +1591,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www.tz.de/welt/rssfeed.rdf](https://www.tz.de/welt/rssfeed.rdf)
@@ -1592,7 +1600,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ERROR
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [http://rss.cnn.com/rss/cnn_allpolitics.rss](http://rss.cnn.com/rss/cnn_allpolitics.rss)
@@ -1609,7 +1617,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:** [https://vice.com/?feed=rss](https://vice.com/?feed=rss)
 
@@ -1617,7 +1625,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www.volkskrant.nl/rss.xml](https://www.volkskrant.nl/rss.xml)
@@ -1642,7 +1650,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:** [https://www.wa.de/rssfeed.rdf](https://www.wa.de/rssfeed.rdf)
 
@@ -1650,7 +1658,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ERROR
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://feeds.washingtonpost.com/rss/world](https://feeds.washingtonpost.com/rss/world)
@@ -1659,16 +1667,16 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www.watson.ch/api/2.0/rss/index.xml](https://www.watson.ch/api/2.0/rss/index.xml)
 
 ![](assets/plots/watson-ch.png)
 
-**Status:** DEGRADED
+**Status:** OK
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www.watson.de/api/2.0/rss/index.xml](https://www.watson.de/api/2.0/rss/index.xml)
@@ -1677,7 +1685,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:** [https://www.waz.de/rss](https://www.waz.de/rss)
 
@@ -1685,7 +1693,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www1.wdr.de/wissen/uebersicht-nachrichten-100.feed](https://www1.wdr.de/wissen/uebersicht-nachrichten-100.feed)
@@ -1694,7 +1702,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www.welt.de/feeds/latest.rss](https://www.welt.de/feeds/latest.rss)
@@ -1703,7 +1711,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www.wiwo.de/contentexport/feed/rss/schlagzeilen](https://www.wiwo.de/contentexport/feed/rss/schlagzeilen)
@@ -1712,7 +1720,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://feeds.a.dj.com/rss/RSSWorldNews.xml](https://feeds.a.dj.com/rss/RSSWorldNews.xml)
@@ -1721,15 +1729,15 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ERROR
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:** [https://www.wz.de/feed.rss](https://www.wz.de/feed.rss)
 
 ![](assets/plots/wz-de.png)
 
-**Status:** OK
+**Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://news.yahoo.com/rss.xml](https://news.yahoo.com/rss.xml)
@@ -1738,7 +1746,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www.zdf.de/rss/zdf/nachrichten](https://www.zdf.de/rss/zdf/nachrichten)
@@ -1747,7 +1755,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:** [https://www.zeit.de/index](https://www.zeit.de/index)
 
@@ -1761,28 +1769,28 @@ Expand
 
 Total Scrapers
 
-192
+193
 
 Expand
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCIgc3R5bGU9ImhlaWdodDoxZW07d2lkdGg6MWVtOyIgYXJpYS1oaWRkZW49InRydWUiIHJvbGU9ImltZyI+PHBhdGggZD0iTTIwIDVDMjAgNC40IDE5LjYgNCAxOSA0SDEzQzEyLjQgNCAxMiAzLjYgMTIgM0MxMiAyLjQgMTIuNCAyIDEzIDJIMjFDMjEuNiAyIDIyIDIuNCAyMiAzVjExQzIyIDExLjYgMjEuNiAxMiAyMSAxMkMyMC40IDEyIDIwIDExLjYgMjAgMTFWNVpNNCAxOUM0IDE5LjYgNC40IDIwIDUgMjBIMTFDMTEuNiAyMCAxMiAyMC40IDEyIDIxQzEyIDIxLjYgMTEuNiAyMiAxMSAyMkgzQzIuNCAyMiAyIDIxLjYgMiAyMVYxM0MyIDEyLjQgMi40IDEyIDMgMTJDMy42IDEyIDQgMTIuNCA0IDEzVjE5WiIgLz48L3N2Zz4=)
 
 OK
 
-104
+108
 
 Expand
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCIgc3R5bGU9ImhlaWdodDoxZW07d2lkdGg6MWVtOyIgYXJpYS1oaWRkZW49InRydWUiIHJvbGU9ImltZyI+PHBhdGggZD0iTTIwIDVDMjAgNC40IDE5LjYgNCAxOSA0SDEzQzEyLjQgNCAxMiAzLjYgMTIgM0MxMiAyLjQgMTIuNCAyIDEzIDJIMjFDMjEuNiAyIDIyIDIuNCAyMiAzVjExQzIyIDExLjYgMjEuNiAxMiAyMSAxMkMyMC40IDEyIDIwIDExLjYgMjAgMTFWNVpNNCAxOUM0IDE5LjYgNC40IDIwIDUgMjBIMTFDMTEuNiAyMCAxMiAyMC40IDEyIDIxQzEyIDIxLjYgMTEuNiAyMiAxMSAyMkgzQzIuNCAyMiAyIDIxLjYgMiAyMVYxM0MyIDEyLjQgMi40IDEyIDMgMTJDMy42IDEyIDQgMTIuNCA0IDEzVjE5WiIgLz48L3N2Zz4=)
 
 Degraded
 
-10
+11
 
 Expand
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCIgc3R5bGU9ImhlaWdodDoxZW07d2lkdGg6MWVtOyIgYXJpYS1oaWRkZW49InRydWUiIHJvbGU9ImltZyI+PHBhdGggZD0iTTIwIDVDMjAgNC40IDE5LjYgNCAxOSA0SDEzQzEyLjQgNCAxMiAzLjYgMTIgM0MxMiAyLjQgMTIuNCAyIDEzIDJIMjFDMjEuNiAyIDIyIDIuNCAyMiAzVjExQzIyIDExLjYgMjEuNiAxMiAyMSAxMkMyMC40IDEyIDIwIDExLjYgMjAgMTFWNVpNNCAxOUM0IDE5LjYgNC40IDIwIDUgMjBIMTFDMTEuNiAyMCAxMiAyMC40IDEyIDIxQzEyIDIxLjYgMTEuNiAyMiAxMSAyMkgzQzIuNCAyMiAyIDIxLjYgMiAyMVYxM0MyIDEyLjQgMi40IDEyIDMgMTJDMy42IDEyIDQgMTIuNCA0IDEzVjE5WiIgLz48L3N2Zz4=)
 
 Broken
 
-42
+38
 
 Expand
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCIgc3R5bGU9ImhlaWdodDoxZW07d2lkdGg6MWVtOyIgYXJpYS1oaWRkZW49InRydWUiIHJvbGU9ImltZyI+PHBhdGggZD0iTTIwIDVDMjAgNC40IDE5LjYgNCAxOSA0SDEzQzEyLjQgNCAxMiAzLjYgMTIgM0MxMiAyLjQgMTIuNCAyIDEzIDJIMjFDMjEuNiAyIDIyIDIuNCAyMiAzVjExQzIyIDExLjYgMjEuNiAxMiAyMSAxMkMyMC40IDEyIDIwIDExLjYgMjAgMTFWNVpNNCAxOUM0IDE5LjYgNC40IDIwIDUgMjBIMTFDMTEuNiAyMCAxMiAyMC40IDEyIDIxQzEyIDIxLjYgMTEuNiAyMiAxMSAyMkgzQzIuNCAyMiAyIDIxLjYgMiAyMVYxM0MyIDEyLjQgMi40IDEyIDMgMTJDMy42IDEyIDQgMTIuNCA0IDEzVjE5WiIgLz48L3N2Zz4=)
@@ -1804,7 +1812,7 @@ Expand
 Expand
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCIgc3R5bGU9ImhlaWdodDoxZW07d2lkdGg6MWVtOyIgYXJpYS1oaWRkZW49InRydWUiIHJvbGU9ImltZyI+PHBhdGggZD0iTTIwIDVDMjAgNC40IDE5LjYgNCAxOSA0SDEzQzEyLjQgNCAxMiAzLjYgMTIgM0MxMiAyLjQgMTIuNCAyIDEzIDJIMjFDMjEuNiAyIDIyIDIuNCAyMiAzVjExQzIyIDExLjYgMjEuNiAxMiAyMSAxMkMyMC40IDEyIDIwIDExLjYgMjAgMTFWNVpNNCAxOUM0IDE5LjYgNC40IDIwIDUgMjBIMTFDMTEuNiAyMCAxMiAyMC40IDEyIDIxQzEyIDIxLjYgMTEuNiAyMiAxMSAyMkgzQzIuNCAyMiAyIDIxLjYgMiAyMVYxM0MyIDEyLjQgMi40IDEyIDMgMTJDMy42IDEyIDQgMTIuNCA0IDEzVjE5WiIgLz48L3N2Zz4=)
 
-Last run: 2026-11-29 17:09 UTC
+Last run: 2026-12-06 17:25 UTC
 
 Expand
 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCIgc3R5bGU9ImhlaWdodDoxZW07d2lkdGg6MWVtOyIgYXJpYS1oaWRkZW49InRydWUiIHJvbGU9ImltZyI+PHBhdGggZD0iTTIwIDVDMjAgNC40IDE5LjYgNCAxOSA0SDEzQzEyLjQgNCAxMiAzLjYgMTIgM0MxMiAyLjQgMTIuNCAyIDEzIDJIMjFDMjEuNiAyIDIyIDIuNCAyMiAzVjExQzIyIDExLjYgMjEuNiAxMiAyMSAxMkMyMC40IDEyIDIwIDExLjYgMjAgMTFWNVpNNCAxOUM0IDE5LjYgNC40IDIwIDUgMjBIMTFDMTEuNiAyMCAxMiAyMC40IDEyIDIxQzEyIDIxLjYgMTEuNiAyMiAxMSAyMkgzQzIuNCAyMiAyIDIxLjYgMiAyMVYxM0MyIDEyLjQgMi40IDEyIDMgMTJDMy42IDEyIDQgMTIuNCA0IDEzVjE5WiIgLz48L3N2Zz4=)
@@ -1827,9 +1835,9 @@ hna.de huffingtonpost.co.uk huffpost.com idnes.cz independent.co.uk
 independent.ie infranken.de irishexaminer.com irishmirror.ie
 irishtimes.com irozhlas.cz joe.ie jungefreiheit.de kabeleins.de
 karlsruhe-insider.de kreiszeitung.de ksta.de kurier.at latimes.com
-lidovky.cz lvz.de malaymail.com malaysiakini.com manager-magazin.de
-marketwatch.com maz-online.de mdr.de mediacourant.nl merkur.de
-metronieuws.nl mopo.de morgenpost.de msnbc.com n-tv.de ndr.de
+lidovky.cz lvz.de mainpost.de malaymail.com malaysiakini.com
+manager-magazin.de marketwatch.com maz-online.de mdr.de mediacourant.nl
+merkur.de metronieuws.nl mopo.de morgenpost.de msnbc.com n-tv.de ndr.de
 news-und-nachrichten.de news.de newsflash24.de newstatesman.com
 newsweek.com nordkurier.de nos.nl novinky.cz noz.de nrc.nl nu.nl nw.de
 nypost.com nytimes.com nzz.ch op-online.de orf.at ostsee-zeitung.de
@@ -1849,7 +1857,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:17
 
 **RSS:**
 [https://www.3sat.de/rss/zdf/gesellschaft](https://www.3sat.de/rss/zdf/gesellschaft)
@@ -1858,7 +1866,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:17
 
 **RSS:** [https://www.abendblatt.de/rss](https://www.abendblatt.de/rss)
 
@@ -1866,7 +1874,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:17
 
 **RSS:**
 [https://www.abendzeitung-muenchen.de/storage/rss/rss/alle-artikel-abendzeitung.xml](https://www.abendzeitung-muenchen.de/storage/rss/rss/alle-artikel-abendzeitung.xml)
@@ -1875,7 +1883,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:17
 
 **RSS:** [https://www.abs-cbn.com/feed](https://www.abs-cbn.com/feed)
 
@@ -1883,7 +1891,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:17
 
 **RSS:** [https://www.ac24.cz/feed/](https://www.ac24.cz/feed/)
 
@@ -1891,7 +1899,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://www.ad.nl/home/rss.xml](https://www.ad.nl/home/rss.xml)
@@ -1900,7 +1908,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:** [https://aftenposten.no/rss](https://aftenposten.no/rss)
 
@@ -1908,7 +1916,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:** [https://www.aktualne.cz/rss](https://www.aktualne.cz/rss)
 
@@ -1916,7 +1924,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://anotherangryvoice.blogspot.com/feeds/posts/default?alt=rss](https://anotherangryvoice.blogspot.com/feeds/posts/default?alt=rss)
@@ -1925,7 +1933,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [http://www.augsburger-allgemeine.de/augsburg/rss](http://www.augsburger-allgemeine.de/augsburg/rss)
@@ -1934,7 +1942,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://www.badische-zeitung.de/topnews.rss](https://www.badische-zeitung.de/topnews.rss)
@@ -1943,7 +1951,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://feeds.bbci.co.uk/news/rss.xml](https://feeds.bbci.co.uk/news/rss.xml)
@@ -1952,7 +1960,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://www.berliner-kurier.de/feed.xml](https://www.berliner-kurier.de/feed.xml)
@@ -1961,16 +1969,16 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:01
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://www.berliner-zeitung.de/feed.xml](https://www.berliner-zeitung.de/feed.xml)
 
 ![](assets/plots/berliner-zeitung-de.png)
 
-**Status:** BROKEN
+**Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://bernama.com/en/rssfeed.php](https://bernama.com/en/rssfeed.php)
@@ -1979,7 +1987,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [http://www.bild.de/rssfeeds/rss3-20745882,feed=alles.bild.html](http://www.bild.de/rssfeeds/rss3-20745882,feed=alles.bild.html)
@@ -1988,7 +1996,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:18
 
 **RSS:** [https://www.blesk.cz/rss](https://www.blesk.cz/rss)
 
@@ -1996,7 +2004,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:18
 
 **RSS:** [https://bnn.de/feed](https://bnn.de/feed)
 
@@ -2004,15 +2012,15 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:18
 
 **RSS:** [https://www.boston.com/feed/](https://www.boston.com/feed/)
 
 ![](assets/plots/boston-com.png)
 
-**Status:** BROKEN
+**Status:** ERROR
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://www.bostonglobe.com/?outputType=rss](https://www.bostonglobe.com/?outputType=rss)
@@ -2021,7 +2029,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:18
 
 **RSS:**
 [https://nachrichtenfeeds.br.de/rss/nachrichten/seiten/QXAPwyN](https://nachrichtenfeeds.br.de/rss/nachrichten/seiten/QXAPwyN)
@@ -2030,7 +2038,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ERROR
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.breakingnews.ie/feed/all.rss](https://www.breakingnews.ie/feed/all.rss)
@@ -2039,7 +2047,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [http://feeds.feedburner.com/BreitbartFeed](http://feeds.feedburner.com/BreitbartFeed)
@@ -2048,7 +2056,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.brisbanetimes.com.au/rss/national/queensland.xml](https://www.brisbanetimes.com.au/rss/national/queensland.xml)
@@ -2057,16 +2065,16 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.businessinsider.de/feed/businessinsider-alle-artikel](https://www.businessinsider.de/feed/businessinsider-alle-artikel)
 
 ![](assets/plots/businessinsider-de.png)
 
-**Status:** OK
+**Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.buzzfeed.com/index.xml](https://www.buzzfeed.com/index.xml)
@@ -2075,15 +2083,15 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:** [https://capetownetc.com/feed](https://capetownetc.com/feed)
 
 ![](assets/plots/capetownetc-com.png)
 
-**Status:** BROKEN
+**Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.cbsnews.com/latest/rss/evening-news](https://www.cbsnews.com/latest/rss/evening-news)
@@ -2092,7 +2100,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://ct24.ceskatelevize.cz/rss](https://ct24.ceskatelevize.cz/rss)
@@ -2101,7 +2109,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.cnet.com/rss/news/](https://www.cnet.com/rss/news/)
@@ -2110,16 +2118,16 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ERROR
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [http://rss.cnn.com/rss/cnn_latest.rss](http://rss.cnn.com/rss/cnn_latest.rss)
 
 ![](assets/plots/cnn-com.png)
 
-**Status:** OK
+**Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:02
+**Last tested:** 2026-12-06 17:19
 
 **RSS:** [https://cnnbrasil.com.br/feed](https://cnnbrasil.com.br/feed)
 
@@ -2135,7 +2143,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.dailymail.co.uk/news/index.rss](https://www.dailymail.co.uk/news/index.rss)
@@ -2144,7 +2152,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:19
 
 **RSS:** [https://decider.com/?feed=rss](https://decider.com/?feed=rss)
 
@@ -2160,7 +2168,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:19
 
 **RSS:** [https://denikn.cz/rss](https://denikn.cz/rss)
 
@@ -2168,7 +2176,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.denverpost.com/rss](https://www.denverpost.com/rss)
@@ -2177,7 +2185,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.der-postillon.com/feeds/posts/default?alt=rss&redirect=false](https://www.der-postillon.com/feeds/posts/default?alt=rss&redirect=false)
@@ -2186,7 +2194,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:19
 
 **RSS:**
 [https://www.derstandard.at/rss](https://www.derstandard.at/rss)
@@ -2195,7 +2203,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:** [https://www.derwesten.de/feed](https://www.derwesten.de/feed)
 
@@ -2203,7 +2211,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.deutschlandfunk.de/nachrichten-100.rss](https://www.deutschlandfunk.de/nachrichten-100.rss)
@@ -2212,7 +2220,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.deutschlandfunkkultur.de/politik-114.rss](https://www.deutschlandfunkkultur.de/politik-114.rss)
@@ -2221,7 +2229,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.dnn.de/arc/outboundfeeds/rss/](https://www.dnn.de/arc/outboundfeeds/rss/)
@@ -2230,7 +2238,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://rss.dw.com/rdf/rss-en-all](https://rss.dw.com/rdf/rss-en-all)
@@ -2239,7 +2247,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.echo24.de/rssfeed.rdf](https://www.echo24.de/rssfeed.rdf)
@@ -2248,7 +2256,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:** [https://epochtimes.de/rss](https://epochtimes.de/rss)
 
@@ -2264,7 +2272,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://evolvepolitics.com/feed](https://evolvepolitics.com/feed)
@@ -2273,7 +2281,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://feed.express.de/feed/rss/index.rss](https://feed.express.de/feed/rss/index.rss)
@@ -2282,7 +2290,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.faz.net/rss/aktuell/](https://www.faz.net/rss/aktuell/)
@@ -2291,7 +2299,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.finanzen.net/rss/news](https://www.finanzen.net/rss/news)
@@ -2300,7 +2308,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.fnp.de/rssfeed.rdf](https://www.fnp.de/rssfeed.rdf)
@@ -2309,7 +2317,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:** [https://focus.de/rss](https://focus.de/rss)
 
@@ -2317,7 +2325,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.forbes.com/business/feed/](https://www.forbes.com/business/feed/)
@@ -2326,7 +2334,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:** [https://fortune.com/feed](https://fortune.com/feed)
 
@@ -2334,7 +2342,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:03
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://moxie.foxbusiness.com/google-publisher/latest.xml](https://moxie.foxbusiness.com/google-publisher/latest.xml)
@@ -2343,7 +2351,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:** [https://foxnews.com/rss](https://foxnews.com/rss)
 
@@ -2351,7 +2359,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:** [http://www.fr.de/rssfeed.rdf](http://www.fr.de/rssfeed.rdf)
 
@@ -2359,7 +2367,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.frankenpost.de/topmeldung.rss2.feed](https://www.frankenpost.de/topmeldung.rss2.feed)
@@ -2368,7 +2376,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.freiepresse.de/rss/rss_regional.php](https://www.freiepresse.de/rss/rss_regional.php)
@@ -2385,7 +2393,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.geenstijl.nl/feeds/recent.atom](https://www.geenstijl.nl/feeds/recent.atom)
@@ -2394,7 +2402,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.handelsblatt.com/contentexport/feed/schlagzeilen](https://www.handelsblatt.com/contentexport/feed/schlagzeilen)
@@ -2403,7 +2411,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.haz.de/arc/outboundfeeds/rss/](https://www.haz.de/arc/outboundfeeds/rss/)
@@ -2412,7 +2420,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:20
 
 **RSS:**
 [https://www.heidelberg24.de/rssfeed.rdf](https://www.heidelberg24.de/rssfeed.rdf)
@@ -2421,7 +2429,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.heise.de/rss/heise.rdf](https://www.heise.de/rss/heise.rdf)
@@ -2430,7 +2438,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:** [https://domaci.hn.cz/?m=rss](https://domaci.hn.cz/?m=rss)
 
@@ -2438,7 +2446,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [http://www.hna.de/politik/rssfeed.xml](http://www.hna.de/politik/rssfeed.xml)
@@ -2447,7 +2455,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.huffingtonpost.co.uk/feeds/index.xml](https://www.huffingtonpost.co.uk/feeds/index.xml)
@@ -2456,7 +2464,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://chaski.huffpost.com/us/auto/vertical/politics](https://chaski.huffpost.com/us/auto/vertical/politics)
@@ -2465,7 +2473,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://servis.idnes.cz/rss.aspx?c=zpravodaj](https://servis.idnes.cz/rss.aspx?c=zpravodaj)
@@ -2474,7 +2482,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.independent.co.uk/news/rss](https://www.independent.co.uk/news/rss)
@@ -2483,7 +2491,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:** [https://independent.ie/rss](https://independent.ie/rss)
 
@@ -2491,7 +2499,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.infranken.de/storage/rss/rss/2.0/startseite.xml](https://www.infranken.de/storage/rss/rss/2.0/startseite.xml)
@@ -2500,7 +2508,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://feeds.feedburner.com/ieireland](https://feeds.feedburner.com/ieireland)
@@ -2509,7 +2517,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:04
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.irishmirror.ie/?service=rss](https://www.irishmirror.ie/?service=rss)
@@ -2518,7 +2526,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.irishtimes.com/arc/outboundfeeds/feed-irish-news/](https://www.irishtimes.com/arc/outboundfeeds/feed-irish-news/)
@@ -2527,7 +2535,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.irozhlas.cz/rss/irozhlas](https://www.irozhlas.cz/rss/irozhlas)
@@ -2536,7 +2544,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:** [https://www.joe.ie/feed](https://www.joe.ie/feed)
 
@@ -2544,7 +2552,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://jungefreiheit.de/?feed=rss2](https://jungefreiheit.de/?feed=rss2)
@@ -2561,7 +2569,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://karlsruhe-insider.de/?feed=rss2](https://karlsruhe-insider.de/?feed=rss2)
@@ -2570,7 +2578,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.kreiszeitung.de/rssfeed.rdf](https://www.kreiszeitung.de/rssfeed.rdf)
@@ -2579,7 +2587,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://feed.ksta.de/feed/rss/politik/index.rss](https://feed.ksta.de/feed/rss/politik/index.rss)
@@ -2588,7 +2596,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:** [https://kurier.at/xml/rssd](https://kurier.at/xml/rssd)
 
@@ -2596,7 +2604,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.latimes.com/politics/rss2.0.xml](https://www.latimes.com/politics/rss2.0.xml)
@@ -2605,7 +2613,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://servis.lidovky.cz/rss.aspx](https://servis.lidovky.cz/rss.aspx)
@@ -2614,7 +2622,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.lvz.de/arc/outboundfeeds/rss/](https://www.lvz.de/arc/outboundfeeds/rss/)
@@ -2623,7 +2631,15 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
+
+**RSS:** [https://mainpost.de/rss](https://mainpost.de/rss)
+
+![](assets/plots/mainpost-de.png)
+
+**Status:** OK
+
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.malaymail.com/feed/rss](https://www.malaymail.com/feed/rss)
@@ -2632,7 +2648,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.malaysiakini.com/rss/en/news](https://www.malaysiakini.com/rss/en/news)
@@ -2641,7 +2657,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://www.manager-magazin.de/news/index.rss](https://www.manager-magazin.de/news/index.rss)
@@ -2650,7 +2666,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:21
 
 **RSS:**
 [https://feeds.content.dowjones.io/public/rss/mw_realtimeheadlines](https://feeds.content.dowjones.io/public/rss/mw_realtimeheadlines)
@@ -2659,7 +2675,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://www.maz-online.de/arc/outboundfeeds/rss/](https://www.maz-online.de/arc/outboundfeeds/rss/)
@@ -2668,7 +2684,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://www.mdr.de/nachrichten/index-rss.xml](https://www.mdr.de/nachrichten/index-rss.xml)
@@ -2677,7 +2693,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://www.mediacourant.nl/feed/](https://www.mediacourant.nl/feed/)
@@ -2686,7 +2702,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [http://www.merkur.de/rssfeed.rdf](http://www.merkur.de/rssfeed.rdf)
@@ -2695,7 +2711,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://www.metronieuws.nl/feed/](https://www.metronieuws.nl/feed/)
@@ -2704,7 +2720,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://www.mopo.de/feed/](https://www.mopo.de/feed/)
 
@@ -2712,7 +2728,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://morgenpost.de/rss](https://morgenpost.de/rss)
 
@@ -2720,7 +2736,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ERROR
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://msnbc.com/feed](https://msnbc.com/feed)
 
@@ -2728,7 +2744,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:05
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://www.n-tv.de/rss](https://www.n-tv.de/rss)
 
@@ -2736,7 +2752,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [http://www.ndr.de/home/index-rss.xml](http://www.ndr.de/home/index-rss.xml)
@@ -2745,7 +2761,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://news-und-nachrichten.de/?feed=rss2](https://news-und-nachrichten.de/?feed=rss2)
@@ -2754,7 +2770,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://www.news.de/rss/364367598/politik/](https://www.news.de/rss/364367598/politik/)
@@ -2763,7 +2779,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://newsflash24.de/?feed=rss2](https://newsflash24.de/?feed=rss2)
@@ -2772,7 +2788,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://www.newstatesman.com/feed/](https://www.newstatesman.com/feed/)
@@ -2781,7 +2797,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://newsweek.com/rss](https://newsweek.com/rss)
 
@@ -2797,7 +2813,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://feeds.nos.nl/nosnieuwsalgemeen](https://feeds.nos.nl/nosnieuwsalgemeen)
@@ -2806,23 +2822,23 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://www.novinky.cz/rss](https://www.novinky.cz/rss)
 
 ![](assets/plots/novinky-cz.png)
 
-**Status:** BROKEN
+**Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://noz.de/rss](https://noz.de/rss)
 
 ![](assets/plots/noz-de.png)
 
-**Status:** DEGRADED
+**Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://nrc.nl/rss](https://nrc.nl/rss)
 
@@ -2830,7 +2846,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:** [https://www.nu.nl/rss](https://www.nu.nl/rss)
 
@@ -2838,7 +2854,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:22
 
 **RSS:**
 [https://www.nw.de/\_export/site_rss/nw/index.rss](https://www.nw.de/_export/site_rss/nw/index.rss)
@@ -2847,7 +2863,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:** [https://nypost.com/?feed=rss2](https://nypost.com/?feed=rss2)
 
@@ -2855,7 +2871,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml](https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml)
@@ -2864,7 +2880,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:** [https://www.nzz.ch/recent.rss](https://www.nzz.ch/recent.rss)
 
@@ -2872,7 +2888,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.op-online.de/rssfeed.rdf](https://www.op-online.de/rssfeed.rdf)
@@ -2881,7 +2897,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:** [https://rss.orf.at/news.xml](https://rss.orf.at/news.xml)
 
@@ -2889,7 +2905,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.ostsee-zeitung.de/arc/outboundfeeds/rss/](https://www.ostsee-zeitung.de/arc/outboundfeeds/rss/)
@@ -2898,7 +2914,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://pagesix.com/?feed=rss2](https://pagesix.com/?feed=rss2)
@@ -2907,7 +2923,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:06
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [http://www.parlamentnilisty.cz/export/rss.aspx](http://www.parlamentnilisty.cz/export/rss.aspx)
@@ -2916,7 +2932,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.presseportal.de/rss/presseportal.rss2](https://www.presseportal.de/rss/presseportal.rss2)
@@ -2933,7 +2949,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.rbb24.de/aktuell/index.xml/feed=rss.xml](https://www.rbb24.de/aktuell/index.xml/feed=rss.xml)
@@ -2942,7 +2958,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://relevanzreporter.de/feed](https://relevanzreporter.de/feed)
@@ -2951,7 +2967,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.rnd.de/arc/outboundfeeds/rss/](https://www.rnd.de/arc/outboundfeeds/rss/)
@@ -2960,7 +2976,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://rollingstone.de/?feed=rss2](https://rollingstone.de/?feed=rss2)
@@ -2969,7 +2985,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:** [https://rp-online.de/feed.rss](https://rp-online.de/feed.rss)
 
@@ -2977,7 +2993,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.rte.ie/feeds/rss/?index=/news/](https://www.rte.ie/feeds/rss/?index=/news/)
@@ -2986,7 +3002,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.rtl.de/rss/feed/news](https://www.rtl.de/rss/feed/news)
@@ -2995,7 +3011,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.rtlnieuws.nl/rss.xml](https://www.rtlnieuws.nl/rss.xml)
@@ -3004,7 +3020,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.rtlnieuws.nl/rss.xml](https://www.rtlnieuws.nl/rss.xml)
@@ -3013,7 +3029,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:** [https://ruhr24.de/feed](https://ruhr24.de/feed)
 
@@ -3021,7 +3037,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://ruhrnachrichten.de/?feed=rss2](https://ruhrnachrichten.de/?feed=rss2)
@@ -3030,7 +3046,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.saechsische.de/arc/outboundfeeds/rss/](https://www.saechsische.de/arc/outboundfeeds/rss/)
@@ -3047,7 +3063,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.seznamzpravy.cz/rss](https://www.seznamzpravy.cz/rss)
@@ -3056,16 +3072,16 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:23
 
 **RSS:**
 [https://www.sfgate.com/bayarea/feed/bay-area-news-429.php](https://www.sfgate.com/bayarea/feed/bay-area-news-429.php)
 
 ![](assets/plots/sfgate-com.png)
 
-**Status:** BROKEN
+**Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:24
 
 **RSS:** [https://shz.de/rss](https://shz.de/rss)
 
@@ -3073,7 +3089,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:24
 
 **RSS:** [https://skwawkbox.org/feed/](https://skwawkbox.org/feed/)
 
@@ -3081,7 +3097,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://feeds.skynews.com/feeds/rss/home.xml](https://feeds.skynews.com/feeds/rss/home.xml)
@@ -3090,7 +3106,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:07
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.spiegel.de/schlagzeilen/index.rss](https://www.spiegel.de/schlagzeilen/index.rss)
@@ -3099,7 +3115,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.srf.ch/news/bnf/rss/1922](https://www.srf.ch/news/bnf/rss/1922)
@@ -3108,7 +3124,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.stern.de/feed/standard/all/](https://www.stern.de/feed/standard/all/)
@@ -3117,7 +3133,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://stuttgarter-zeitung.de/index.rss](https://stuttgarter-zeitung.de/index.rss)
@@ -3126,7 +3142,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://rss.sueddeutsche.de/alles](https://rss.sueddeutsche.de/alles)
@@ -3135,7 +3151,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.suedkurier.de/storage/rss/rss/sbh.xml](https://www.suedkurier.de/storage/rss/rss/sbh.xml)
@@ -3152,7 +3168,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.swr.de/~rss/index.xml](https://www.swr.de/~rss/index.xml)
@@ -3161,7 +3177,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.swr3.de/~rss/index.xml](https://www.swr3.de/~rss/index.xml)
@@ -3170,7 +3186,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.swrfernsehen.de/~rss/index.xml](https://www.swrfernsehen.de/~rss/index.xml)
@@ -3179,7 +3195,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.t-online.de/nachrichten/feed.rss](https://www.t-online.de/nachrichten/feed.rss)
@@ -3188,7 +3204,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:** [https://t3n.de/rss.xml](https://t3n.de/rss.xml)
 
@@ -3204,7 +3220,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://partner-feeds.publishing.tamedia.ch/rss/tagesanzeiger](https://partner-feeds.publishing.tamedia.ch/rss/tagesanzeiger)
@@ -3213,7 +3229,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml](https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml)
@@ -3222,7 +3238,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [http://www.tagesspiegel.de/contentexport/feed/home](http://www.tagesspiegel.de/contentexport/feed/home)
@@ -3231,7 +3247,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:** [https://taz.de/rss.xml](https://taz.de/rss.xml)
 
@@ -3239,7 +3255,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://techrepublic.com/?feed=rss2](https://techrepublic.com/?feed=rss2)
@@ -3248,7 +3264,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.telegraaf.nl/rss.xml](https://www.telegraaf.nl/rss.xml)
@@ -3257,7 +3273,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.telegraph.co.uk/rss.xml](https://www.telegraph.co.uk/rss.xml)
@@ -3274,16 +3290,16 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://thecanary.co/?feed=rss](https://thecanary.co/?feed=rss)
 
 ![](assets/plots/thecanary-co.png)
 
-**Status:** DEGRADED
+**Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://theguardian.com/data/rss](https://theguardian.com/data/rss)
@@ -3292,7 +3308,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.thejournal.ie/feed/](https://www.thejournal.ie/feed/)
@@ -3309,7 +3325,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:** [https://www.thesun.ie/feed/](https://www.thesun.ie/feed/)
 
@@ -3317,7 +3333,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:24
 
 **RSS:**
 [https://www.thueringer-allgemeine.de/rss](https://www.thueringer-allgemeine.de/rss)
@@ -3326,7 +3342,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:25
 
 **RSS:** [https://time.com/feed](https://time.com/feed)
 
@@ -3334,7 +3350,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:08
+**Last tested:** 2026-12-06 17:25
 
 **RSS:** [https://tribpub.com/rss](https://tribpub.com/rss)
 
@@ -3342,7 +3358,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www.tz.de/welt/rssfeed.rdf](https://www.tz.de/welt/rssfeed.rdf)
@@ -3351,7 +3367,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ERROR
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [http://rss.cnn.com/rss/cnn_allpolitics.rss](http://rss.cnn.com/rss/cnn_allpolitics.rss)
@@ -3368,7 +3384,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:** [https://vice.com/?feed=rss](https://vice.com/?feed=rss)
 
@@ -3376,7 +3392,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www.volkskrant.nl/rss.xml](https://www.volkskrant.nl/rss.xml)
@@ -3401,7 +3417,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:** [https://www.wa.de/rssfeed.rdf](https://www.wa.de/rssfeed.rdf)
 
@@ -3409,7 +3425,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ERROR
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://feeds.washingtonpost.com/rss/world](https://feeds.washingtonpost.com/rss/world)
@@ -3418,16 +3434,16 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www.watson.ch/api/2.0/rss/index.xml](https://www.watson.ch/api/2.0/rss/index.xml)
 
 ![](assets/plots/watson-ch.png)
 
-**Status:** DEGRADED
+**Status:** OK
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www.watson.de/api/2.0/rss/index.xml](https://www.watson.de/api/2.0/rss/index.xml)
@@ -3436,7 +3452,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:** [https://www.waz.de/rss](https://www.waz.de/rss)
 
@@ -3444,7 +3460,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www1.wdr.de/wissen/uebersicht-nachrichten-100.feed](https://www1.wdr.de/wissen/uebersicht-nachrichten-100.feed)
@@ -3453,7 +3469,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www.welt.de/feeds/latest.rss](https://www.welt.de/feeds/latest.rss)
@@ -3462,7 +3478,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** OK
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www.wiwo.de/contentexport/feed/rss/schlagzeilen](https://www.wiwo.de/contentexport/feed/rss/schlagzeilen)
@@ -3471,7 +3487,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ACCESS_DENIED
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://feeds.a.dj.com/rss/RSSWorldNews.xml](https://feeds.a.dj.com/rss/RSSWorldNews.xml)
@@ -3480,15 +3496,15 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** ERROR
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:** [https://www.wz.de/feed.rss](https://www.wz.de/feed.rss)
 
 ![](assets/plots/wz-de.png)
 
-**Status:** OK
+**Status:** DEGRADED
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://news.yahoo.com/rss.xml](https://news.yahoo.com/rss.xml)
@@ -3497,7 +3513,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:**
 [https://www.zdf.de/rss/zdf/nachrichten](https://www.zdf.de/rss/zdf/nachrichten)
@@ -3506,7 +3522,7 @@ wsj.com wz.de yahoo.com zdf.de zeit.de
 
 **Status:** BROKEN
 
-**Last tested:** 2026-11-29 17:09
+**Last tested:** 2026-12-06 17:25
 
 **RSS:** [https://www.zeit.de/index](https://www.zeit.de/index)
 

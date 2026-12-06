@@ -121,9 +121,9 @@ pb_available()
 #> [191] "watson.ch"                      "watson.de"                     
 #> [193] "waz.de"                         "wdr.de"                        
 #> [195] "welt.de"                        "wiwo.de"                       
-#> [197] "wsj.com"                        "wz.de"                         
-#> [199] "yahoo.com"                      "zdf.de"                        
-#> [201] "zeit.de"                       
+#> [197] "wn.de"                          "wsj.com"                       
+#> [199] "wz.de"                          "yahoo.com"                     
+#> [201] "zdf.de"                         "zeit.de"                       
 pb_available("https://edition.cnn.com/",
              "https://www.nytimes.com/",
              "https://www.google.com/")
